@@ -1,0 +1,22 @@
+{
+  "name": "Mahalakshmi Textiles Manager",
+  "short_name": "Mahalakshmi Tex",
+  "description": "Sales, Raw Material & Stock Management App for Mahalakshmi Textiles",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdfbf7",
+  "theme_color": "#7f1d1d",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
